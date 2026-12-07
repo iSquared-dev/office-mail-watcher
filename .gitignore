@@ -1,0 +1,5 @@
+/config.php
+/secrets/
+/state.json
+/state.json.tmp.*
+/tests/tmp/
